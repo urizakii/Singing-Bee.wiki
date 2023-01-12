@@ -13,5 +13,5 @@ All of the members has the developer roles.
 
 ## UI/UX & Designs
 + Manalo Irish - @IwissManalo
-+ Lumanog Ian
++ Lumanog Ian - @ianaumi
 
